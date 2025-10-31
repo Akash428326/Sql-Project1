@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Replace the placeholders below with your Supabase project URL and anon key when testing without a bundler -->
+  <meta name="supabase-url" content="YOUR_SUPABASE_URL_HERE">
+  <meta name="supabase-anon-key" content="YOUR_SUPABASE_ANON_KEY_HERE">
+  <title>Add New Event - Event Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script type="module" src="./add-event-handler.js"></script>
+  <div class="container">
+    <header>
+      <h1>📅 Add New Event</h1>
+      <p class="subtitle">Create a new event for your planner</p>
+    </header>
+
+    <div class="form-container">
+      <form class="event-form">
+        <div class="form-group">
+          <label for="event_name">Event Name</label>
+          <input
+            type="text"
+            id="event_name"
+            name="event_name"
+            placeholder="Enter event name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="event_date">Event Date</label>
+          <input
+            type="date"
+            id="event_date"
+            name="event_date"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="status">Status</label>
+          <select id="status" name="status" required>
+            <option value="">-- Select Status --</option>
+            <option value="Pending">Pending</option>
+            <option value="Completed">Completed</option>
+          </select>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-success">Add Event</button>
+          <a href="index.html" class="btn btn-secondary">Cancel</a>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <p>Event Planner &copy; 2025 | Built with HTML, CSS & PL/SQL</p>
+    </footer>
+  </div>
+</body>
+</html>
